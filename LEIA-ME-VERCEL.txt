@@ -1,0 +1,18 @@
+COMO PUBLICAR NA VERCEL
+
+1. Extraia o ZIP. Este pacote e a versao React/Vite, nao PHP.
+2. No GitHub, abra seu repositorio ou crie um novo repositorio privado.
+3. Use Add file > Upload files e envie o conteudo extraido, nao o ZIP nem a pasta externa.
+4. Confira package.json, index.html, vercel.json e as pastas src e public na raiz.
+5. IMPORTANTE: envie tambem .env.production. Ele contem apenas a configuracao publica de conexao do app, nao senha administrativa. Se estiver oculto, habilite arquivos ocultos no seu computador.
+6. Confirme o envio com Commit changes.
+7. Na Vercel, use Add New > Project e importe esse repositorio.
+8. Framework Preset: Vite. Root Directory: raiz do repositorio. Build Command: npm run build. Output Directory: dist. Install Command: npm install.
+9. Clique Deploy e aguarde Ready. O arquivo .env.production ja configura a conexao do app; nao e necessario criar outro banco.
+10. Abra Visit. Para o painel, adicione /secret ao endereco e use a senha do painel.
+
+SE O PROJETO JA EXISTE NA VERCEL
+Atualize os arquivos no repositorio conectado. Depois de salvar, confira o novo deploy em Deployments. Se precisar, use Redeploy no deploy do commit atualizado e desmarque Use existing Build Cache, caso apareca.
+
+IMPORTANTE
+Este ZIP contem o codigo atual, nao uma copia dos documentos enviados. O app continua usando o mesmo Lovable Cloud. Publicar novamente nao recupera documentos apagados. Nao execute os arquivos de migrations para esta republicacao.
